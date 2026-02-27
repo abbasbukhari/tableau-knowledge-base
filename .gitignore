@@ -1,0 +1,17 @@
+# Obsidian workspace files (local only — no need to share)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.obsidian/themes/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temp/lock files
+.~lock.*
+
+# Windows system files
+Thumbs.db
+desktop.ini
