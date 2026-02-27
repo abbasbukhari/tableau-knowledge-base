@@ -17,7 +17,7 @@ Built for people who learn by doing and want a reference they can actually use, 
 
 **Option B — Clone with git**
 ```bash
-git clone https://github.com/YOUR_USERNAME/tableau-knowledge-base.git
+git clone https://github.com/abbasbukhari/tableau-knowledge-base.git
 ```
 
 ---
